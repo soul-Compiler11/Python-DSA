@@ -821,6 +821,7 @@ class Solution(object):
 """
 
 #  day 43 remove duplicate from sorted list
+"""
 class Solution(object):
     def removeDuplicates(self, head):
         if not head:
@@ -832,3 +833,19 @@ class Solution(object):
             else:
                 current = current.next
         return head
+"""
+
+# day 43 set mismatch
+from collections import Counter
+class Solution(object):
+    def findErrorNums(self, nums):
+        rep = None
+        mis = None
+        n = len(nums)
+        lookup = Counter(nums)
+        for i in range(1, n + 1):
+            if i not in lookup:
+                mis = i
+            if lookup[i] > 1:
+                rep = i
+        return [rep, mis]
