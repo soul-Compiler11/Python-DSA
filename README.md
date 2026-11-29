@@ -14,6 +14,7 @@
 | [0204-count-primes](https://github.com/soul-Compiler11/Python-DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/soul-Compiler11/Python-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -85,6 +86,7 @@
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -165,6 +167,7 @@
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0409-longest-palindrome) |
+| [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
 | ------- |
@@ -174,6 +177,7 @@
 | [0242-valid-anagram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 ## Backtracking
 |  |
 | ------- |
