@@ -836,6 +836,7 @@ class Solution(object):
 """
 
 # day 43 set mismatch
+"""
 from collections import Counter
 class Solution(object):
     def findErrorNums(self, nums):
@@ -849,3 +850,9 @@ class Solution(object):
             if lookup[i] > 1:
                 rep = i
         return [rep, mis]
+"""
+
+#  day 44 how many numbers are smaller than the current number
+class Solution(object):
+    def smallerNumbersThanCurrent(self, nums):
+        return [sorted(nums).index(num) for num in nums]
