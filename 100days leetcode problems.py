@@ -853,6 +853,19 @@ class Solution(object):
 """
 
 #  day 44 how many numbers are smaller than the current number
+"""
 class Solution(object):
     def smallerNumbersThanCurrent(self, nums):
         return [sorted(nums).index(num) for num in nums]
+"""
+
+#  day 45 find all numbers disappeared in an array
+class Solution(object):
+    def findDisappearedNumbers(self, nums):
+        n= len(nums)
+        nums = set(nums)
+        result = []
+        for i in range(1, n + 1):
+            if i not in nums:
+                result.append(i)
+        return result
