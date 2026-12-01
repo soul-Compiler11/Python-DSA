@@ -14,6 +14,7 @@
 | [0204-count-primes](https://github.com/soul-Compiler11/Python-DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/soul-Compiler11/Python-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1470-shuffle-the-array) |
@@ -168,6 +169,7 @@
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0409-longest-palindrome) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
