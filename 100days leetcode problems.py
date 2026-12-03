@@ -912,6 +912,7 @@ class Solution(object):
 """
 
 # day 46 Exclusive Time of functions
+"""
 class Solution(object):
     def exclusivetime(self, n, logs):
         execution_time = [0] * n
@@ -930,3 +931,16 @@ class Solution(object):
                 execution_time[stack.pop()] += timestamp - prev_start_time + 1
                 prev_start_time = timestamp + 1
         return execution_time
+"""
+
+# day 47 final price with a special discount in a shop
+class solution(object):
+    def finalPrices(self, prices):
+        res = [p for p in prices]
+        stack =[]
+        for i in range(len(prices)):
+            while stack and prices[stack[-1]] >= prices[i]:
+                j = stack.pop()
+                res[j] -= prices[i]
+            stack.append(i)
+        return res
