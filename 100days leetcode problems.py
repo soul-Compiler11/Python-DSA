@@ -934,6 +934,7 @@ class Solution(object):
 """
 
 # day 47 final price with a special discount in a shop
+"""
 class solution(object):
     def finalPrices(self, prices):
         res = [p for p in prices]
@@ -944,3 +945,16 @@ class solution(object):
                 res[j] -= prices[i]
             stack.append(i)
         return res
+"""
+
+# day 47 daily temperatures
+class Solution(object):
+    def dailyTemperatures(self, temperatures):
+        stack = []
+        ans = [0] * len(temperatures)
+        for x in range(len(temperatures)):
+            while stack and temperatures[stack[-1]] < temperatures[x]:
+                index = stack.pop()
+                ans[index] = x - index
+            stack.append(x)
+        return ans
