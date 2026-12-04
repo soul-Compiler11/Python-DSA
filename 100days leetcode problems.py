@@ -948,6 +948,7 @@ class solution(object):
 """
 
 # day 47 daily temperatures
+"""
 class Solution(object):
     def dailyTemperatures(self, temperatures):
         stack = []
@@ -958,3 +959,19 @@ class Solution(object):
                 ans[index] = x - index
             stack.append(x)
         return ans
+"""
+
+# day 48 largest rectangle in histogram
+class Solution(object):
+    def largestRectangleArea(self, heights):
+        n = len(heights)
+        st = []
+        max_area = 0
+        for i in range(n + 1):
+            h = 0 if i == n else heights[i]
+            while st and h < heights[st[-1]]:
+                height = heights[st.pop()]
+                width = i if not st else i - st[-1] -1
+                max_area = max(max_area, height * width)
+            st.append(i)
+        return max_area
