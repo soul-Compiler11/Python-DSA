@@ -962,6 +962,7 @@ class Solution(object):
 """
 
 # day 48 largest rectangle in histogram
+"""
 class Solution(object):
     def largestRectangleArea(self, heights):
         n = len(heights)
@@ -975,3 +976,13 @@ class Solution(object):
                 max_area = max(max_area, height * width)
             st.append(i)
         return max_area
+"""
+
+# day 48 first matching character from both ends
+class Solution(object):
+    def firstMatchingCharacter(self, s):
+        n = len(s)
+        for i in range(n // 2 + 1):
+            if s[i] == s[n - 1 - i]:
+                return i
+        return -1
