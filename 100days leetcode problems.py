@@ -979,6 +979,7 @@ class Solution(object):
 """
 
 # day 48 first matching character from both ends
+"""
 class Solution(object):
     def firstMatchingCharacter(self, s):
         n = len(s)
@@ -986,3 +987,15 @@ class Solution(object):
             if s[i] == s[n - 1 - i]:
                 return i
         return -1
+"""
+
+# day 49 Resulting string after adjacent removals
+class Solution(object):
+    def removeDuplicates(self, s):
+        stack = []
+        for char in s:
+            if stack and abs(ord(stack[-1]) - ord(char)) in (1, 25):
+                stack.pop()
+            else:
+                stack.append(char)
+        return ''.join(stack)
