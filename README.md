@@ -28,6 +28,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/soul-Compiler11/Python-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/soul-Compiler11/Python-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/soul-Compiler11/Python-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -113,6 +114,7 @@
 | [1441-build-an-array-with-stack-operations](https://github.com/soul-Compiler11/Python-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/soul-Compiler11/Python-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soul-Compiler11/Python-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
@@ -280,4 +282,5 @@
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2073-time-needed-to-buy-tickets](https://github.com/soul-Compiler11/Python-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
