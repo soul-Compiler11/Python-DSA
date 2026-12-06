@@ -26,6 +26,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/soul-Compiler11/Python-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1929-concatenation-of-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/soul-Compiler11/Python-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/soul-Compiler11/Python-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -110,6 +111,7 @@
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [1441-build-an-array-with-stack-operations](https://github.com/soul-Compiler11/Python-DSA/tree/master/1441-build-an-array-with-stack-operations) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soul-Compiler11/Python-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -123,6 +125,7 @@
 | [0739-daily-temperatures](https://github.com/soul-Compiler11/Python-DSA/tree/master/0739-daily-temperatures) |
 | [1441-build-an-array-with-stack-operations](https://github.com/soul-Compiler11/Python-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/soul-Compiler11/Python-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soul-Compiler11/Python-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -273,4 +276,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Queue
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
