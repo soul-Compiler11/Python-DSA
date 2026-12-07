@@ -1022,6 +1022,7 @@ class Solution(object):
 """
 
 # day 50 time to buy tickets
+"""
 class Solution(object):
     def timeRequiredToBuy(self, tickets, k):
         time = 0
@@ -1032,3 +1033,19 @@ class Solution(object):
             else:
                 time += min(tickets[k] - 1, tickets[person])
         return time
+"""
+
+# day 51 container with most water
+class Solution(object):
+    def maxArea(self, height):
+        left = 0
+        right = len(height) - 1
+        max_area = float('-inf')
+        while left < right:
+            area = min(height[left], height[right]) * (right - left)
+            max_area = max(max_area, area)
+            if height[left] < height[right]:
+                left += 1
+            else:
+                right -= 1
+        return max_area
