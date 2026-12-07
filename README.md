@@ -38,6 +38,7 @@
 | [0005-longest-palindromic-substring](https://github.com/soul-Compiler11/Python-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/soul-Compiler11/Python-DSA/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/soul-Compiler11/Python-DSA/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/soul-Compiler11/Python-DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
@@ -82,6 +83,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/soul-Compiler11/Python-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
@@ -221,6 +223,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
