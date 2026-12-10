@@ -1150,6 +1150,7 @@ class MyQueue(object):
 """
 
 # day 53 matching substring after replacement
+"""
 class Solution(object):
     def matchReplacement(self, s, sub, mappings):
         from collections import defaultdict
@@ -1170,3 +1171,19 @@ class Solution(object):
             if not valid: continue
             return True
         return False
+"""
+
+# day 54 remove nth node from end of the list
+class Solution(object):
+    def removeNthFromEnd(self, head, n):
+        slow = head
+        fast = head
+        for _ in range(n):
+            fast = fast.next
+        if fast == None:
+            return head.next
+        while fast.next is not None:
+            slow = slow.next
+            fast = fast.next
+        slow.next = slow.next.next
+        return head
