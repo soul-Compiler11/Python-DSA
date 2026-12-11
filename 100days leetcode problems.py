@@ -1191,6 +1191,7 @@ class Solution(object):
 """
 
 # day 54 4sum
+"""
 class Solution(object):
     def fourSum(self, nums, target):
         n= len(nums)
@@ -1219,3 +1220,12 @@ class Solution(object):
                     else:
                         l -= 1
         return ans
+"""
+
+# day 55 replace element in an array
+class Solution(object):
+    def arrayChange(self, nums, operations):
+        mp =dict()
+        for x, y in reversed(operations):
+            mp[x] = mp.get(y, y)
+        return [mp.get(x, x) for x in nums]
