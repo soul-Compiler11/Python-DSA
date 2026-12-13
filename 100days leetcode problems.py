@@ -1277,9 +1277,24 @@ class Solution(object):
 """
 
 # day 57 replace all digits with character
+"""
 class Solution(object):
     def replaceDigits(self, s):
         chars = list(s)
         for i in range(1, len(chars), 2):
             chars[i] = chr(ord(chars[i - 1]) + int(chars[i]))
         return ''.join(chars)
+"""
+
+#  day 57 swap node in pairs
+class Soluion(object):
+    def swapPairs(self, head):
+        dummy_head = ListNode()
+        dummy_head.next = head
+        curr = dummy_head
+        while curr.next and curr.next.next:
+            temp1 = curr.next
+            temp2 = curr.next.next
+            curr.next, temp2.next, temp1.next = temp2, temp1, temp2.next
+            curr = temp1
+        return dummy_head.next
