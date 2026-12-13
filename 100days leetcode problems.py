@@ -1247,9 +1247,7 @@ class Solution(object):
 """
 
 # day 56 letter combination of phone number
-from unittest import result
-
-
+"""
 class Solution(object):
     def letterCombinations(self, digits):
         if not digits:
@@ -1276,3 +1274,12 @@ class Solution(object):
                 subset.pop()
         solve(0,[])
         return result
+"""
+
+# day 57 replace all digits with character
+class Solution(object):
+    def replaceDigits(self, s):
+        chars = list(s)
+        for i in range(1, len(chars), 2):
+            chars[i] = chr(ord(chars[i - 1]) + int(chars[i]))
+        return ''.join(chars)
