@@ -108,6 +108,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/soul-Compiler11/Python-DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/soul-Compiler11/Python-DSA/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0136-single-number) |
@@ -157,6 +158,7 @@
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/soul-Compiler11/Python-DSA/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/soul-Compiler11/Python-DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
