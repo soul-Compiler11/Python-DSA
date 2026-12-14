@@ -1287,6 +1287,7 @@ class Solution(object):
 """
 
 #  day 57 swap node in pairs
+"""
 class Soluion(object):
     def swapPairs(self, head):
         dummy_head = ListNode()
@@ -1298,3 +1299,21 @@ class Soluion(object):
             curr.next, temp2.next, temp1.next = temp2, temp1, temp2.next
             curr = temp1
         return dummy_head.next
+"""
+
+# day 58 divide two integers
+class Solution(object):
+    def divide(self, dividend, divisor):
+        neg = (dividend < 0) != (divisor < 0)
+        a, b = abs(dividend), abs(divisor)
+        q = 0
+        while a >= b:
+            chunk, power = b, 1
+            while (chunk << 1) <= a:
+                chunk <<= 1
+                power <<= 1
+            a -= chunk
+            q += power
+        if neg:
+            return -q
+        return min(q, 2147483647)
