@@ -203,6 +203,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0191-number-of-1-bits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0191-number-of-1-bits) |
 ## Hash Table
 |  |
@@ -279,6 +280,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/soul-Compiler11/Python-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/soul-Compiler11/Python-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## String Matching
@@ -322,4 +324,16 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/soul-Compiler11/Python-DSA/tree/master/0232-implement-queue-using-stacks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
