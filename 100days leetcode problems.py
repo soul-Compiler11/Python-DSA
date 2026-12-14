@@ -1302,6 +1302,7 @@ class Soluion(object):
 """
 
 # day 58 divide two integers
+"""
 class Solution(object):
     def divide(self, dividend, divisor):
         neg = (dividend < 0) != (divisor < 0)
@@ -1317,3 +1318,22 @@ class Solution(object):
         if neg:
             return -q
         return min(q, 2147483647)
+"""
+
+# day 58 merge k sorted lists
+import heapq
+class solution(object):
+    def mergeKlists(self, lists):
+        heap =[]
+        head = ListNode(-1)
+        root = head
+        for idx, element in enumerate(lists):
+            if element:
+                heapq.heappush(heap, (element.val, idx, element))
+        while heap:
+            val, idx, node = heapq.heappop(heap)
+            head.next = ListNode(val)
+            head = head.next
+            if node.next:
+                heapq.heappush(heap, (node.next.val, idx, node.next))
+        return root.next
