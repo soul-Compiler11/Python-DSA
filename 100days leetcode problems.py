@@ -1321,6 +1321,7 @@ class Solution(object):
 """
 
 # day 58 merge k sorted lists
+"""
 import heapq
 class solution(object):
     def mergeKlists(self, lists):
@@ -1337,3 +1338,31 @@ class solution(object):
             if node.next:
                 heapq.heappush(heap, (node.next.val, idx, node.next))
         return root.next
+"""
+
+# day 59 Reverse nodes in K group
+class Solution(object):
+    def reverseKgroup(self, head, k):
+        dummy = ListNode(0)
+        dummy.next = head
+        group_prev = dummy
+        while True:
+            kth = self.getkth(group_prev, k)
+            if not kth:
+                break
+            group_next = kth.next
+            prev, curr = kth.next, group_prev.next
+            while curr != group_next:
+                temp = curr.next
+                curr.next = prev
+                prev = curr
+                curr = temp
+            temp = group_prev.next
+            group_prev.next = kth
+            group_prev = temp
+        return dummy.next
+    def getkth(self, curr, k):
+        while curr and k > 0:
+            curr = curr.next
+            k -= 1
+        return curr
