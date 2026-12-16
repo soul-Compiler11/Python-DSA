@@ -1370,6 +1370,7 @@ class Solution(object):
 """
 
 # day 59 substring with concatenation of all words
+"""
 class Solution(object):
     def findSubstring(self, s, words):
         if not s or not words:
@@ -1407,3 +1408,12 @@ class Solution(object):
                     count = 0
                     left = j + word_length
         return result
+"""
+
+# day 60 nim game
+class Solution(object):
+    def canWinNim(self, n):
+        if (n % 4 == 0):
+            return False
+        else:
+            return True
