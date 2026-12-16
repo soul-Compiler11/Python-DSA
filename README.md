@@ -174,6 +174,7 @@
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
@@ -344,4 +345,24 @@
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/soul-Compiler11/Python-DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
