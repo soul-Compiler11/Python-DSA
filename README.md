@@ -55,6 +55,7 @@
 | [0058-length-of-last-word](https://github.com/soul-Compiler11/Python-DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0125-valid-palindrome) |
+| [0166-fraction-to-recurring-decimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/soul-Compiler11/Python-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0205-isomorphic-strings) |
@@ -169,6 +170,7 @@
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/soul-Compiler11/Python-DSA/tree/master/0089-gray-code) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/soul-Compiler11/Python-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/soul-Compiler11/Python-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0202-happy-number) |
@@ -216,6 +218,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/soul-Compiler11/Python-DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/soul-Compiler11/Python-DSA/tree/master/0049-group-anagrams) |
+| [0166-fraction-to-recurring-decimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/soul-Compiler11/Python-DSA/tree/master/0217-contains-duplicate) |
