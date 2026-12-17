@@ -1421,6 +1421,7 @@ class Solution(object):
 """
 
 # day 60 multiply strings
+"""
 class Solution(object):
     def multiply(self, num1, num2):
         if num1 == "0" or num2 == "0":
@@ -1437,3 +1438,33 @@ class Solution(object):
                 result[p1] += total // 10
         ans = "".join(map(str, result))
         return ans.lstrip("0")
+"""
+
+# day 61 Fraction to recurring to decimal
+class Solution(object):
+    def fractionToDecimal(self, numerator, denominator):
+        if numerator == "0":
+            return "0"
+        res = []
+        if (numerator < 0) and (denominator > 0):
+            numerator = abs(numerator)
+            res.append("-")
+        elif (denominator < 0) and (numerator > 0):
+            denominator = abs(denominator)
+            res.append("-")
+        res.append(str(numerator // denominator))
+        remainder = numerator % denominator
+        if remainder == 0:
+            return "".join(res)
+        res.append(".")
+        s = dict()
+        while remainder:
+            if remainder in s:
+                res.insert(s[remainder], "(")
+                res.append(")")
+                break
+            s[remainder] = len(res)
+            remainder = remainder * 10
+            res.append(str(remainder // denominator))
+            remainder = remainder % denominator
+        return "".join(res)
