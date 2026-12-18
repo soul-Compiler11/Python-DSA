@@ -1472,6 +1472,7 @@ class Solution(object):
 """
 
 # day 62 valid perfect square
+"""
 class solution(object):
     def isPerfectSquare(self, num):
         i = 1
@@ -1479,3 +1480,9 @@ class solution(object):
             num -= i
             i += 2
         return num == 0
+"""
+
+# day 62 arranging coins
+class Soluton(object):
+    def arrangeCoins(self, n):
+        return (int)((2 * n + 0.25) ** 0.5 - 0.5)
