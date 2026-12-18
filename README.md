@@ -183,6 +183,7 @@
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/soul-Compiler11/Python-DSA/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
@@ -195,6 +196,7 @@
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/soul-Compiler11/Python-DSA/tree/master/0441-arranging-coins) |
 ## Newton's Method
 |  |
 | ------- |
