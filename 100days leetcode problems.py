@@ -1441,6 +1441,7 @@ class Solution(object):
 """
 
 # day 61 Fraction to recurring to decimal
+"""
 class Solution(object):
     def fractionToDecimal(self, numerator, denominator):
         if numerator == "0":
@@ -1468,3 +1469,13 @@ class Solution(object):
             res.append(str(remainder // denominator))
             remainder = remainder % denominator
         return "".join(res)
+"""
+
+# day 62 valid perfect square
+class solution(object):
+    def isPerfectSquare(self, num):
+        i = 1
+        while (num > 0):
+            num -= i
+            i += 2
+        return num == 0
