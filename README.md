@@ -180,6 +180,7 @@
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+| [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
@@ -193,6 +194,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
 | ------- |
