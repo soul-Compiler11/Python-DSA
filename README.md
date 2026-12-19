@@ -65,6 +65,7 @@
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/soul-Compiler11/Python-DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
 | [1844-replace-all-digits-with-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -136,6 +137,7 @@
 | [0043-multiply-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/soul-Compiler11/Python-DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [1441-build-an-array-with-stack-operations](https://github.com/soul-Compiler11/Python-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -185,6 +187,7 @@
 | [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/soul-Compiler11/Python-DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/soul-Compiler11/Python-DSA/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
