@@ -1483,6 +1483,20 @@ class solution(object):
 """
 
 # day 62 arranging coins
+"""
 class Soluton(object):
     def arrangeCoins(self, n):
         return (int)((2 * n + 0.25) ** 0.5 - 0.5)
+"""
+
+# day 63 check if string is a prefix of an  array
+class Solution(object):
+    def isPrefixString(self, s, words):
+        pos = 0
+        for w in words:
+            if s[pos:pos + len(w)] != w:
+                return False
+            pos += len(w)
+            if pos == len(s):
+                return True
+        return False
