@@ -1490,6 +1490,7 @@ class Soluton(object):
 """
 
 # day 63 check if string is a prefix of an  array
+"""
 class Solution(object):
     def isPrefixString(self, s, words):
         pos = 0
@@ -1500,3 +1501,19 @@ class Solution(object):
             if pos == len(s):
                 return True
         return False
+"""
+
+# day 63 fizz buzz
+class Solution(object):
+    def fizzBuzz(self, n):
+        result = []
+        for i in range(1, n + 1):
+            s = ''
+            if (i % 3 == 0):
+                s += 'Fizz'
+            if (i % 5 == 0):
+                s += 'Buzz'
+            if (s == ''):
+                s += str(i)
+            result.append(s)
+        return result
