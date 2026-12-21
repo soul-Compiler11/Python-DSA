@@ -1544,6 +1544,7 @@ class Solutom(object):
 """
 
 # day 65 Integer break
+"""
 class Solution(object):
     def integerBreak(self, n):
         if n <= 3:
@@ -1554,3 +1555,17 @@ class Solution(object):
             return 2*2*pow(3, (n - 4)//3)
         if n % 3 == 2:
             return 2*3*pow(3, (n- 5)//3)
+"""
+
+# day 65 perfect square
+class Solution(object):
+    def numSquares(self, n):
+        dp = [float('inf')] * (n + 1)
+        dp[0] = 0
+        count = 1
+        while count * count <= n:
+            sq = count * count
+            for i in range(sq, n + 1):
+                dp[i] = min(dp[i - sq] + 1, dp[i])
+            count += 1
+        return dp[n]
