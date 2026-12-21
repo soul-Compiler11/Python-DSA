@@ -107,6 +107,7 @@
 | [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
+| [0343-integer-break](https://github.com/soul-Compiler11/Python-DSA/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Manacher
@@ -187,6 +188,7 @@
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
+| [0343-integer-break](https://github.com/soul-Compiler11/Python-DSA/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/soul-Compiler11/Python-DSA/tree/master/0412-fizz-buzz) |
