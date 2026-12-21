@@ -1521,6 +1521,7 @@ class Solution(object):
 """
 
 # day 64 Sum of subarray ranges
+"""
 class Solutom(object):
     def subArrayRanges(self, nums):
         ans = cur = 0  
@@ -1540,3 +1541,16 @@ class Solutom(object):
             lows.append((x, cnt))
             ans += cur
         return ans
+"""
+
+# day 65 Integer break
+class Solution(object):
+    def integerBreak(self, n):
+        if n <= 3:
+            return n - 1
+        if n % 3 == 0:
+            return pow(3, n//3)
+        if n % 3 == 1:
+            return 2*2*pow(3, (n - 4)//3)
+        if n % 3 == 2:
+            return 2*3*pow(3, (n- 5)//3)
