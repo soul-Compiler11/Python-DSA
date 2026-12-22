@@ -75,6 +75,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/soul-Compiler11/Python-DSA/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soul-Compiler11/Python-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/soul-Compiler11/Python-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -247,6 +248,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -260,6 +262,7 @@
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -301,6 +304,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/soul-Compiler11/Python-DSA/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0409-longest-palindrome) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -331,6 +335,7 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
