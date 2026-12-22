@@ -1573,8 +1573,20 @@ class Solution(object):
 """
 
 # day 66 Minimum deletion for at most k distincts characters
+"""
 class Solution(object):
     def minDeletion(self, s, k):
         counts = sorted(map(s.count, set(s)))
         extra = max(0, len(counts) - k)
         return sum(counts[:extra])
+"""
+
+# day 66 Bulb switcher
+class Solution(object):
+    def bulbswitch(self, n):
+        count = 0
+        i = 1
+        while i*i <= n:
+            count += 1
+            i += 1
+        return count
