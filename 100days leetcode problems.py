@@ -1558,6 +1558,7 @@ class Solution(object):
 """
 
 # day 65 perfect square
+"""
 class Solution(object):
     def numSquares(self, n):
         dp = [float('inf')] * (n + 1)
@@ -1569,3 +1570,11 @@ class Solution(object):
                 dp[i] = min(dp[i - sq] + 1, dp[i])
             count += 1
         return dp[n]
+"""
+
+# day 66 Minimum deletion for at most k distincts characters
+class Solution(object):
+    def minDeletion(self, s, k):
+        counts = sorted(map(s.count, set(s)))
+        extra = max(0, len(counts) - k)
+        return sum(counts[:extra])
