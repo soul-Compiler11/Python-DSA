@@ -1594,6 +1594,17 @@ class Solution(object):
 """
 
 # day 67 power of three
+"""
 class Solution(object):
     def isPowerOfThree(self, n):
         return n > 0 and 1162261467 % n == 0
+"""
+
+#  day 67 Power of four
+import math
+class Solution(object):
+    def isPowerOfFour(self, n):
+        if (n < 1):
+            return False
+        x = math.log10(n)/math.log10(4)
+        return x % 1 == 0
