@@ -126,6 +126,7 @@
 | [0191-number-of-1-bits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/soul-Compiler11/Python-DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
@@ -193,6 +194,7 @@
 | [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/soul-Compiler11/Python-DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/soul-Compiler11/Python-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/soul-Compiler11/Python-DSA/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/soul-Compiler11/Python-DSA/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soul-Compiler11/Python-DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -284,6 +286,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/soul-Compiler11/Python-DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/soul-Compiler11/Python-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/soul-Compiler11/Python-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
 ## Number Theory
 |  |
