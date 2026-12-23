@@ -1582,6 +1582,7 @@ class Solution(object):
 """
 
 # day 66 Bulb switcher
+"""
 class Solution(object):
     def bulbswitch(self, n):
         count = 0
@@ -1590,3 +1591,9 @@ class Solution(object):
             count += 1
             i += 1
         return count
+"""
+
+# day 67 power of three
+class Solution(object):
+    def isPowerOfThree(self, n):
+        return n > 0 and 1162261467 % n == 0
