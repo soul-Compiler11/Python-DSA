@@ -1612,6 +1612,7 @@ class Solution(object):
 """
 
 # day 68 Ugly number 2 
+"""
 class Solution(object):
     def nthUglyNumber(self, n):
         ugly_nums_list = [1]
@@ -1631,3 +1632,15 @@ class Solution(object):
             if minimum == by5:
                 five_position += 1
         return ugly_nums_list[-1]
+"""
+
+# day 68 Rotating image
+class Solution(object):
+    def rotate(self, matrix):
+        n = len(matrix)
+        for i in range(0, n - 1):
+            for j in range(i + 1, n):
+                matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
+        for i in range(n):
+            matrix[i].reverse()
+        return matrix
