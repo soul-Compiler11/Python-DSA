@@ -11,6 +11,7 @@
 | [0018-4sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/soul-Compiler11/Python-DSA/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/soul-Compiler11/Python-DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/soul-Compiler11/Python-DSA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/soul-Compiler11/Python-DSA/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -176,6 +177,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/soul-Compiler11/Python-DSA/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/soul-Compiler11/Python-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/soul-Compiler11/Python-DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
@@ -416,4 +418,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/soul-Compiler11/Python-DSA/tree/master/0279-perfect-squares) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/soul-Compiler11/Python-DSA/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
