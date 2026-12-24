@@ -108,6 +108,7 @@
 | [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
+| [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/soul-Compiler11/Python-DSA/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/soul-Compiler11/Python-DSA/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
@@ -189,6 +190,7 @@
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/soul-Compiler11/Python-DSA/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/soul-Compiler11/Python-DSA/tree/master/0292-nim-game) |
@@ -244,6 +246,7 @@
 | [0205-isomorphic-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/soul-Compiler11/Python-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/soul-Compiler11/Python-DSA/tree/master/0409-longest-palindrome) |
@@ -367,6 +370,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/soul-Compiler11/Python-DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 ## Merge Sort
 |  |
 | ------- |
