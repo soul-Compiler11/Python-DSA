@@ -40,6 +40,7 @@
 | [2301-match-substring-after-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/soul-Compiler11/Python-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/soul-Compiler11/Python-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/soul-Compiler11/Python-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -138,6 +139,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soul-Compiler11/Python-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/soul-Compiler11/Python-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
