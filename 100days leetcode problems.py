@@ -1656,7 +1656,7 @@ class Solution(object):
             v = lights[i]
             if v > 0:
                 diff[max(0, i - v)] += 1
-                diff[min(0, i + v + 1)] -= 1
+                diff[min(n, i + v + 1)] -= 1
         diff[n] += 1
         is_lit = 0
         length = 0
