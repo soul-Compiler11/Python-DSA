@@ -1693,6 +1693,7 @@ class Solution(object):
 """
 
 # day 70 unique paths
+"""
 class Solution(object):
     def uniquePaths(self, m, n):
         dp = [[0 for c in range(n)] for r in range(m)]
@@ -1702,3 +1703,29 @@ class Solution(object):
             for c in range(1, n):
                 dp[r][c] = dp[r-1][c] + dp[r][c-1]
         return dp[-1][-1]
+"""
+
+# day 70 Basic calculator
+class Solution(object):
+    def calculate(self, s):
+        cur = res = 0
+        sign = 1
+        stack = []
+        for char in s:
+            if char.isdigit():
+                cur = cur * 10 + int(char)
+            elif char in ['+', '-']:
+                res += sign * cur
+                sign = 1 if char == '+' else -1
+                cur = 0
+            elif char == "(":
+                stack.append(res)
+                stack.append(sign)
+                sign = 1
+                res = 0
+            elif char == ")":
+                res += sign * cur
+                res *= stack.pop()
+                res += stack.pop()
+                cur = 0
+        return res + sign * cur
