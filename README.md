@@ -63,6 +63,7 @@
 | [0168-excel-sheet-column-title](https://github.com/soul-Compiler11/Python-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0205-isomorphic-strings) |
+| [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
@@ -162,6 +163,7 @@
 | [0020-valid-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/soul-Compiler11/Python-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/soul-Compiler11/Python-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0636-exclusive-time-of-functions](https://github.com/soul-Compiler11/Python-DSA/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/soul-Compiler11/Python-DSA/tree/master/0739-daily-temperatures) |
@@ -194,6 +196,7 @@
 | [0171-excel-sheet-column-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/soul-Compiler11/Python-DSA/tree/master/0204-count-primes) |
+| [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
@@ -295,6 +298,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/soul-Compiler11/Python-DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/soul-Compiler11/Python-DSA/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/soul-Compiler11/Python-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/soul-Compiler11/Python-DSA/tree/master/0342-power-of-four) |
