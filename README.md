@@ -109,6 +109,7 @@
 | [0005-longest-palindromic-substring](https://github.com/soul-Compiler11/Python-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/soul-Compiler11/Python-DSA/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/soul-Compiler11/Python-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/soul-Compiler11/Python-DSA/tree/master/0279-perfect-squares) |
@@ -181,6 +182,7 @@
 | [0043-multiply-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/soul-Compiler11/Python-DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/soul-Compiler11/Python-DSA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/soul-Compiler11/Python-DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/soul-Compiler11/Python-DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/soul-Compiler11/Python-DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
@@ -426,4 +428,8 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/soul-Compiler11/Python-DSA/tree/master/0048-rotate-image) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/soul-Compiler11/Python-DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
