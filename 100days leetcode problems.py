@@ -1733,6 +1733,7 @@ class Solution(object):
 """
 
 # day 71 Kth distinct string in an array
+"""
 class Solution(object):
     def kthDistinct(self, arr, k):
         dict = {}
@@ -1748,3 +1749,19 @@ class Solution(object):
                 if c == k:
                     return v
         return ''
+"""
+
+# day 71 Construct the rectangle
+from math import inf
+class Solution(object):
+    def constructRectangle(self, area):
+        mn = float('inf')
+        a = [area, 1]
+        for width in range(1, int(area**0.5) + 1):
+            length = area // width
+            if area % width == 0 and length >= width:
+                if length - width < mn:
+                    a[0] = length
+                    a[1] = width
+                    mn = length - width
+        return a
