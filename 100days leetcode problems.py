@@ -1706,6 +1706,7 @@ class Solution(object):
 """
 
 # day 70 Basic calculator
+"""
 class Solution(object):
     def calculate(self, s):
         cur = res = 0
@@ -1729,3 +1730,21 @@ class Solution(object):
                 res += stack.pop()
                 cur = 0
         return res + sign * cur
+"""
+
+# day 71 Kth distinct string in an array
+class Solution(object):
+    def kthDistinct(self, arr, k):
+        dict = {}
+        for s in arr:
+            if s in dict:
+                dict[s] += 1
+            else:
+                dict[s] = 1
+        c = 0
+        for v in arr:
+            if dict[v] == 1:
+                c += 1
+                if c == k:
+                    return v
+        return ''
