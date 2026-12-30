@@ -33,6 +33,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soul-Compiler11/Python-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/soul-Compiler11/Python-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/soul-Compiler11/Python-DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/2256-minimum-average-difference) |
@@ -74,6 +75,7 @@
 | [0504-base-7](https://github.com/soul-Compiler11/Python-DSA/tree/master/0504-base-7) |
 | [1844-replace-all-digits-with-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/soul-Compiler11/Python-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/2301-match-substring-after-replacement) |
@@ -263,6 +265,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/soul-Compiler11/Python-DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/soul-Compiler11/Python-DSA/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -356,6 +359,7 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/soul-Compiler11/Python-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soul-Compiler11/Python-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
