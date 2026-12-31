@@ -1769,8 +1769,30 @@ class Solution(object):
 """
 
 # day 72 Find Center of star graph
+"""
 class Solution(object):
     def findCenter(self, edges):
         edge0 = edges[0]
         edge1 = edges[1]
         return edge0[0] if edge0[0] in edge1 else edge0[1]
+"""
+
+# day 72 Different ways to add parenthesis
+class Solution(object):
+    def diffWaysToCompute(self, expression):
+        if expression.isdigit():
+            return [int(expression)]
+        result = []
+        for i, char in enumerate(expression):
+            if char in "+-*":
+                left = self.diffWaysToCompute(expression[:i])
+                right = self.diffWaysToCompute(expression[i+1:])
+                for l in left:
+                    for r in right:
+                        if char == '+':
+                            result.append(l+r)
+                        elif char == '-':
+                            result.append(l-r)
+                        elif char == '*':
+                            result.append(l*r)
+        return result
