@@ -441,4 +441,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/soul-Compiler11/Python-DSA/tree/master/0062-unique-paths) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/soul-Compiler11/Python-DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
