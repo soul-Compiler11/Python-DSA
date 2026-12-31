@@ -65,6 +65,7 @@
 | [0171-excel-sheet-column-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/soul-Compiler11/Python-DSA/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/soul-Compiler11/Python-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/soul-Compiler11/Python-DSA/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/soul-Compiler11/Python-DSA/tree/master/0389-find-the-difference) |
@@ -114,6 +115,7 @@
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/soul-Compiler11/Python-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/soul-Compiler11/Python-DSA/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/soul-Compiler11/Python-DSA/tree/master/0343-integer-break) |
@@ -179,6 +181,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 ## Math
 |  |
 | ------- |
@@ -200,6 +203,7 @@
 | [0204-count-primes](https://github.com/soul-Compiler11/Python-DSA/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/soul-Compiler11/Python-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/soul-Compiler11/Python-DSA/tree/master/0264-ugly-number-ii) |
@@ -237,6 +241,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/soul-Compiler11/Python-DSA/tree/master/0070-climbing-stairs) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
 ## Enumeration
 |  |
@@ -304,6 +309,7 @@
 | [0050-powx-n](https://github.com/soul-Compiler11/Python-DSA/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/soul-Compiler11/Python-DSA/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/soul-Compiler11/Python-DSA/tree/master/0231-power-of-two) |
+| [0241-different-ways-to-add-parentheses](https://github.com/soul-Compiler11/Python-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0326-power-of-three](https://github.com/soul-Compiler11/Python-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/soul-Compiler11/Python-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0509-fibonacci-number) |
