@@ -1752,6 +1752,7 @@ class Solution(object):
 """
 
 # day 71 Construct the rectangle
+"""
 from math import inf
 class Solution(object):
     def constructRectangle(self, area):
@@ -1765,3 +1766,11 @@ class Solution(object):
                     a[1] = width
                     mn = length - width
         return a
+"""
+
+# day 72 Find Center of star graph
+class Solution(object):
+    def findCenter(self, edges):
+        edge0 = edges[0]
+        edge1 = edges[1]
+        return edge0[0] if edge0[0] in edge1 else edge0[1]
