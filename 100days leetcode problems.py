@@ -1778,6 +1778,7 @@ class Solution(object):
 """
 
 # day 72 Different ways to add parenthesis
+"""
 class Solution(object):
     def diffWaysToCompute(self, expression):
         if expression.isdigit():
@@ -1796,3 +1797,16 @@ class Solution(object):
                         elif char == '*':
                             result.append(l*r)
         return result
+"""
+
+# day 73 First bad version
+class Solution(object):
+    def firstBadVersion(self, n):
+        left, right = 1, n
+        while (left < right):
+            mid = (left + right) // 2
+            if (isBadVersion(mid)):
+                right = mid
+            else:
+                left = mid + 1
+        return left
