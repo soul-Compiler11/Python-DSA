@@ -231,6 +231,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/soul-Compiler11/Python-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/soul-Compiler11/Python-DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/soul-Compiler11/Python-DSA/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/soul-Compiler11/Python-DSA/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/soul-Compiler11/Python-DSA/tree/master/0441-arranging-coins) |
 ## Newton's Method
@@ -451,4 +452,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/soul-Compiler11/Python-DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/soul-Compiler11/Python-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
