@@ -1800,6 +1800,7 @@ class Solution(object):
 """
 
 # day 73 First bad version
+"""
 class Solution(object):
     def firstBadVersion(self, n):
         left, right = 1, n
@@ -1810,3 +1811,22 @@ class Solution(object):
             else:
                 left = mid + 1
         return left
+"""
+
+# day 73 Second largest digit in a string
+class Solution(object):
+    def secondHigest(self, s):
+        count_s = -1
+        count_t = -1
+        for char in s:
+            if char.isdigit():
+                digit = int(char)
+                if digit > count_s:
+                    count_t = count_s
+                    count_s = digit
+                elif digit > count_t and digit < count_s:
+                    count_t = digit
+        if count_t == -1:
+            return -1
+        else:
+            return count_t
